@@ -18,7 +18,7 @@ const STORE_KEY = "acm_os:store";
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const em = (s) => String(s || "").trim().toLowerCase();
 const SECRET = process.env.SESSION_SECRET || process.env.OTP_SECRET || sha(
-  process.env.RESEND_API_KEY || process.env.GMAIL_APP_PASSWORD || process.env.SMTP_URL || "acm-os-dev-secret-change-in-prod"
+  process.env.reses_API_KEY || process.env.GMAIL_APP_PASSWORD || process.env.SMTP_URL || "acm-os-dev-secret-change-in-prod"
 );
 
 const emptyStore = () => ({ centers: {}, users: {}, sessions: {} });

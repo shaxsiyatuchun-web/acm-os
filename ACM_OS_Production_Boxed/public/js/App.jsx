@@ -45,6 +45,7 @@ function App() {
     setTimeout(() => setToast(null), type === "error" ? 8000 : 3500);
   };
 
+  const [activeTab, setActiveTab] = useState("dashboard");
   const [selectedBranch, setSelectedBranch] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeReceipt, setActiveReceipt] = useState(null);

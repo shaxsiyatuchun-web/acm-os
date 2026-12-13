@@ -4,7 +4,7 @@ window.ACM.AuthView = function AuthView({
   toast, authScreen, setAuthScreen, setShowAuth,
   emailInput, setEmailInput, passwordInput, setPasswordInput,
   nameInput, setNameInput, otpInput, setOtpInput,
-  handleLogin, triggerOtp, handleVerifyOtp, resend
+  handleLogin, triggerOtp, handleVerifyOtp
 }) {
   const { Icon, AUTH_FEATURES, AUTH_TICKS } = window.ACM;
 
